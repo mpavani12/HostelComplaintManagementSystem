@@ -86,21 +86,21 @@ CREATE TABLE complaints (
 );
 
 ## Default Login Credentials
-Role	Username	Password	Department
+Role	    Username	    Password	    Department
 
-Admin	admin	admin123	-
+Admin	    admin	    admin123	    -
 
-Staff	ravi	ravi123	Electrical
+Staff	    ravi	    ravi123	        Electrical
 
-Staff	kumar	kumar123	Plumbing
+Staff	    kumar	    kumar123	    Plumbing
 
-Staff	sneha	sneha123	Wi-Fi
+Staff	    sneha	    sneha123	    Wi-Fi
 
-Staff	anjali	anjali123	Cleaning
+Staff	    anjali	    anjali123	    Cleaning
 
-Staff	rahul	rahul123	Furniture
+Staff	    rahul	    rahul123	    Furniture
 
-Student	(Register)	(Register)	-
+Student	    (Register)	    (Register)	    -
 
 ## How to Run
 * Clone the repository:
