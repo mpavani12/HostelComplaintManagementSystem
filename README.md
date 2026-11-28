@@ -40,10 +40,8 @@ The project was originally built as a Java console application and has been migr
 ## Database Setup
 Before running the project, execute these queries in MySQL Workbench:
 
-sql
-
+### sql
 CREATE DATABASE hostel_db; 
-
 USE hostel_db;
 
 CREATE TABLE users ( 
@@ -82,7 +80,7 @@ Student	(Register)	(Register)	-
 ## How to Run
 * Clone the repository:
 
-bash
+   bash
 git clone https://github.com/yourusername/hostel-complaint-system.git
 * Import the project into Eclipse IDE (File -> Import -> Existing Projects into Workspace).
 
