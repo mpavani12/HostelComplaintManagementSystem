@@ -41,7 +41,9 @@ The project was originally built as a Java console application and has been migr
 Before running the project, execute these queries in MySQL Workbench:
 
 sql
+
 CREATE DATABASE hostel_db; 
+
 USE hostel_db;
 
 CREATE TABLE users ( 
@@ -66,3 +68,30 @@ CREATE TABLE complaints (
     progress_note TEXT, 
     FOREIGN KEY (student_id) REFERENCES users(id) 
 );
+
+## Default Login Credentials
+Role	Username	Password	Department
+Admin	admin	admin123	-
+Staff	ravi	ravi123	Electrical
+Staff	kumar	kumar123	Plumbing
+Staff	sneha	sneha123	Wi-Fi
+Staff	anjali	anjali123	Cleaning
+Staff	rahul	rahul123	Furniture
+Student	(Register)	(Register)	-
+
+## How to Run
+* Clone the repository:
+
+bash
+git clone https://github.com/yourusername/hostel-complaint-system.git
+* Import the project into Eclipse IDE (File -> Import -> Existing Projects into Workspace).
+
+* Add the mysql-connector-j-9.x.x.jar file to the src/main/webapp/WEB-INF/lib/ folder.
+
+* Open src/main/java/util/DBConnection.java and update the PASSWORD to your local MySQL password.
+
+* Right-click the project -> Run As -> Run on Server (Select Apache Tomcat v9.0).
+
+* Open your browser and navigate to: http://localhost:8080/HostelComplaintSystem/login.jsp
+(Note: Replace 8080 with your specific Tomcat port number if different, e.g., 2026).
+
