@@ -41,40 +41,65 @@ The project was originally built as a Java console application and has been migr
 Before running the project, execute these queries in MySQL Workbench:
 
 ### sql
-CREATE DATABASE hostel_db; 
+CREATE DATABASE hostel_db;
+
 USE hostel_db;
 
 CREATE TABLE users ( 
+
     id VARCHAR(20) PRIMARY KEY, 
+    
     name VARCHAR(100) NOT NULL, 
+    
     phone VARCHAR(15) UNIQUE NOT NULL, 
+    
     username VARCHAR(50) UNIQUE NOT NULL, 
+    
     password VARCHAR(100) NOT NULL, 
+    
     role ENUM('STUDENT', 'STAFF', 'ADMIN') NOT NULL, 
+    
     room_number VARCHAR(10),
+    
     department VARCHAR(50)
 );
 
 CREATE TABLE complaints ( 
-    complaint_id VARCHAR(20) PRIMARY KEY, 
+
+    complaint_id VARCHAR(20) PRIMARY KEY,
+    
     student_id VARCHAR(20), 
+    
     title VARCHAR(100) NOT NULL, 
+    
     description TEXT, 
+    
     category VARCHAR(50), 
+    
     status VARCHAR(20) DEFAULT 'PENDING', 
+    
     assigned_staff_id VARCHAR(20), 
+    
     progress_note TEXT, 
+    
     FOREIGN KEY (student_id) REFERENCES users(id) 
 );
 
 ## Default Login Credentials
 Role	Username	Password	Department
+
 Admin	admin	admin123	-
+
 Staff	ravi	ravi123	Electrical
+
 Staff	kumar	kumar123	Plumbing
+
 Staff	sneha	sneha123	Wi-Fi
+
 Staff	anjali	anjali123	Cleaning
+
 Staff	rahul	rahul123	Furniture
+
 Student	(Register)	(Register)	-
 
 ## How to Run
